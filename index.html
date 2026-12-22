@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c211e">
+  <meta name="description" content="2027 年 5 月 17 至 25 日，从桐乡出发，九天登嵩山、恒山、华山。查阅每日交通、餐馆实拍、三岳卫星路线和可编辑的逐日预算。">
+  <title>三岳行 · 五月旅行手册</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="motion.css?v=3">
+  <link rel="stylesheet" href="budget.css?v=3">
+  <link rel="preload" as="image" href="media/hero.webp">
+  <script type="module" src="app.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">跳到行程</a>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="三岳行首页">
+      <svg viewBox="0 0 44 35" fill="none" aria-hidden="true"><path d="m2 30 12-19 7 11L31 4l11 26M5 30h34M27 11l4 5 4-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>三岳行</span>
+    </a>
+    <nav class="topnav" aria-label="攻略导航">
+      <a href="#day-1" data-section="day">日程</a>
+      <a href="#map-song" data-section="map">登山路线</a>
+      <a href="#food" data-section="food">餐馆相册</a>
+      <a href="#stays" data-section="stays">住宿与车票</a>
+      <a href="#budget" data-section="budget">旅行预算</a>
+    </nav>
+    <button class="qr-trigger" type="button" data-qr aria-label="打开攻略二维码"><span data-icon="qr"></span><span class="qr-label">扫码打开</span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div id="hero-image" class="hero-image" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-date"><span></span> 2027.05.17 — 05.25</p>
+          <h1 id="hero-title">五月，<br>去看三岳<span>。</span></h1>
+          <a class="hero-cost" href="#budget"><span data-icon="wallet"></span>单人全程预计 <b data-total></b><span class="hero-cost-edit">改预算</span></a>
+          <div class="hero-actions">
+            <a class="button primary" href="#day-1"><span data-icon="calendar"></span>每日行程</a>
+            <a class="button glass" href="#map-song"><span data-icon="map"></span>登山地图</a>
+          </div>
+        </div>
+        <div class="peak-picker">
+          <div class="peak-guide"><span>左右滑动看三岳</span><span class="peak-hint"><i></i></span></div>
+          <div id="vistas" role="group" aria-label="选择封面山景"></div>
+        </div>
+      </div>
+      <a id="hero-credit" class="hero-credit" target="_blank" rel="noopener noreferrer"></a>
+    </section>
+
+    <div class="route-strip">
+      <div class="wide strip-inner">
+        <div class="strip-length"><strong>9</strong> 天 <b>·</b> <strong>8</strong> 晚</div>
+        <div class="trip-line" aria-label="桐乡、登封、大同、浑源、华阴、桐乡">
+          <span>桐乡</span><span>登封</span><span>大同 / 浑源</span><span>华阴</span><span>桐乡</span>
+        </div>
+        <span class="strip-aside">3 次登山 · 华山前休息一天</span>
+      </div>
+    </div>
+
+    <div class="wide workspace" id="workspace" tabindex="-1">
+      <div id="view" aria-live="polite"><p class="loading">正在加载旅行手册…</p></div>
+    </div>
+  </main>
+
+  <nav class="mobile-nav" aria-label="手机攻略导航">
+    <a href="#day-1" data-section="day"><span data-icon="calendar"></span>日程</a>
+    <a href="#map-song" data-section="map"><span data-icon="map"></span>山路</a>
+    <a href="#food" data-section="food"><span data-icon="food"></span>餐馆</a>
+    <a href="#stays" data-section="stays"><span data-icon="train"></span>住行</a>
+    <a href="#budget" data-section="budget"><span data-icon="wallet"></span>预算</a>
+  </nav>
+
+  <footer class="footer" id="credits">
+    <div class="wide footer-inner">
+      <span>三岳行 · 2027 年 5 月</span>
+      <span>资料核对于 2026 年 12 月。车次、票价及开放以出行日公告为准。</span>
+    </div>
+  </footer>
+
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="dialog-shell">
+      <button type="button" class="dialog-close" aria-label="关闭详情" data-close>×</button>
+      <div id="sheet-content"></div>
+    </div>
+  </dialog>
+  <div role="status" class="toast" id="toast" hidden></div>
+  <noscript><p class="wide noscript">请开启 JavaScript 查看行程、餐馆相册和登山地图。</p></noscript>
+</body>
+</html>
